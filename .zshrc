@@ -164,7 +164,8 @@ if [[ $(uname) == "Darwin" ]]; then
     . "/Users/sauravahmed/.deno/env"
     echo "From a macOS environment!"
     # binding ollama to 0.0.0.0
-    launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+    # launchctl setenv OLLAMA_HOST 0.0.0.0:11434
+    HOMEBREW_NO_AUTO_UPDATE=1
 
 
 # for linux
