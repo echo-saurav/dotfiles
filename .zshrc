@@ -21,6 +21,7 @@ antigen bundle MichaelAquilina/zsh-you-should-use
 antigen bundle zsh-users/zsh-syntax-highlighting
 antigen bundle zsh-users/zsh-autosuggestions
 antigen theme spaceship-prompt/spaceship-prompt
+antigen bundle zsh-users/zsh-history-substring-search
 antigen apply
 
 
@@ -123,6 +124,10 @@ select-word-style bash
 # https://github.com/ajeetdsouza/zoxide
 # eval "$(zoxide init --cmd cd zsh)"
 
+# zsh-history-substring-search configuration
+bindkey '^[[A' history-substring-search-up # or '\eOA'
+bindkey '^[[B' history-substring-search-down # or '\eOB'
+HISTORY_SUBSTRING_SEARCH_ENSURE_UNIQUE=1
 
 #________________________________________________
 # plugin code
