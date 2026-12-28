@@ -125,11 +125,11 @@ select-word-style bash
 # eval "$(zoxide init --cmd cd zsh)"
 
 # zsh-history-substring-search configuration
-bindkey '^[[A' history-substring-search-up # or '\eOA'
-bindkey '\eOA' history-substring-search-up # or '\eOA'
+bindkey '^[[A' history-substring-search-up 
+# bindkey '\eOA' history-substring-search-up
 
-bindkey '^[[B' history-substring-search-down # or '\eOB'
-bindkey '\eOB' history-substring-search-down # or '\eOB'
+bindkey '^[[B' history-substring-search-down
+# bindkey '\eOB' history-substring-search-down
 
 HISTORY_SUBSTRING_SEARCH_ENSURE_UNIQUE=1
 
